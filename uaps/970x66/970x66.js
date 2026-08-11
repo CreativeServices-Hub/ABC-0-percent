@@ -3,7 +3,7 @@
 var p; // shortcut to reference prototypes
 var lib={};var ss={};var img={};
 lib.ssMetadata = [
-		{name:"970x66_atlas_1", frames: [[0,0,600,500],[602,0,1280,100],[602,102,1280,100],[602,204,1280,100],[602,306,1280,100],[602,408,1280,100],[0,510,1280,100],[0,612,1280,100],[0,714,1280,100],[1282,510,364,34]]}
+		{name:"970x66_atlas_1", frames: [[0,0,600,500],[602,0,1280,100],[602,102,1280,100],[602,204,1280,100],[602,306,1280,100],[602,408,1280,100],[0,510,1280,100],[0,612,1280,100],[1282,510,364,34],[1282,546,475,26]]}
 ];
 
 
@@ -48,49 +48,49 @@ lib.ssMetadata = [
 
 
 
-(lib.ABC0APR_0001s_0002_ReplacingyourHVACsystemhasneverbeeneasier = function() {
+(lib.ABC0APR_0001s_0003_ABCGreenBlockswithdarkdescriptorsTradmarked = function() {
 	this.initialize(ss["970x66_atlas_1"]);
 	this.gotoAndStop(3);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.ABC0APR_0001s_0003_ABCGreenBlockswithdarkdescriptorsTradmarked = function() {
+(lib.ABC0APR_0001s_0004_Layer2 = function() {
 	this.initialize(ss["970x66_atlas_1"]);
 	this.gotoAndStop(4);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.ABC0APR_0001s_0004_Layer2 = function() {
+(lib.ABC0APR_0001s_0005_Group1copy = function() {
 	this.initialize(ss["970x66_atlas_1"]);
 	this.gotoAndStop(5);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.ABC0APR_0001s_0005_Group1copy = function() {
+(lib.ABC0APR_0001s_0006_ILLICENSE055013536 = function() {
 	this.initialize(ss["970x66_atlas_1"]);
 	this.gotoAndStop(6);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.ABC0APR_0001s_0006_ILLICENSE055013536 = function() {
+(lib.AsteriskCopy = function() {
 	this.initialize(ss["970x66_atlas_1"]);
 	this.gotoAndStop(7);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.AsteriskCopy = function() {
+(lib.Bitmap44 = function() {
 	this.initialize(ss["970x66_atlas_1"]);
 	this.gotoAndStop(8);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.Bitmap44 = function() {
+(lib.Bitmap45 = function() {
 	this.initialize(ss["970x66_atlas_1"]);
 	this.gotoAndStop(9);
 }).prototype = p = new cjs.Sprite();
@@ -176,15 +176,15 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.instance = new lib.ABC0APR_0001s_0002_ReplacingyourHVACsystemhasneverbeeneasier();
-	this.instance.setTransform(0,-7);
+	this.instance = new lib.Bitmap45();
+	this.instance.setTransform(94,11,0.6884,0.6879);
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
 
 	this._renderFirstFrame();
 
 }).prototype = p = new cjs.MovieClip();
-p.nominalBounds = new cjs.Rectangle(0,-7,1280,100);
+p.nominalBounds = new cjs.Rectangle(94,11,327,17.9);
 
 
 (lib.Symbol1 = function(mode,startPosition,loop,reversed) {
@@ -270,11 +270,10 @@ if (reversed == null) { reversed = false; }
 
 	// limited_offer
 	this.instance_5 = new lib.Symbol7("synched",0);
-	this.instance_5.setTransform(422.4,130,0.66,0.66,0,0,0,640,209);
-	this.instance_5.alpha = 0;
+	this.instance_5.setTransform(417.45,93.95,0.66,0.66,0,0,0,640.1,209);
 	this.instance_5._off = true;
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_5).wait(25).to({_off:false},0).to({y:137.95,alpha:1},15,cjs.Ease.backOut).wait(200));
+	this.timeline.addTween(cjs.Tween.get(this.instance_5).wait(25).to({_off:false},0).to({y:137.95},15,cjs.Ease.get(1)).wait(200));
 
 	// Layer_3
 	this.instance_6 = new lib.Symbol1("synched",0);
@@ -282,7 +281,7 @@ if (reversed == null) { reversed = false; }
 	this.instance_6.alpha = 0;
 	this.instance_6._off = true;
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_6).wait(82).to({_off:false},0).to({x:422.4,alpha:1},18,cjs.Ease.backOut).wait(140));
+	this.timeline.addTween(cjs.Tween.get(this.instance_6).wait(89).to({_off:false},0).to({x:422.4,alpha:1},18,cjs.Ease.backOut).wait(133));
 
 	// Layer_2
 	this.instance_7 = new lib.ABC0APR_0001s_0003_ABCGreenBlockswithdarkdescriptorsTradmarked();
@@ -305,7 +304,7 @@ if (reversed == null) { reversed = false; }
 	this._renderFirstFrame();
 
 }).prototype = p = new lib.AnMovieClip();
-p.nominalBounds = new cjs.Rectangle(483.4,-226,470.20000000000005,302.1);
+p.nominalBounds = new cjs.Rectangle(483.4,-226,465.30000000000007,297);
 // library properties:
 lib.properties = {
 	id: '218B41B0527B415DB5C2D4D702281420',

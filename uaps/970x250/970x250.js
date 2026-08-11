@@ -3,7 +3,7 @@
 var p; // shortcut to reference prototypes
 var lib={};var ss={};var img={};
 lib.ssMetadata = [
-		{name:"970x250_atlas_1", frames: [[0,0,1280,418],[1282,0,1280,418],[2564,0,1280,418],[0,420,1280,418],[1282,420,1280,418],[2564,420,1280,418],[0,840,1280,418],[1282,840,1280,418],[2564,840,1280,418],[0,1260,1280,418],[1282,1260,1280,418],[2564,1260,1280,418],[0,1680,1280,418],[1282,1680,1280,418]]}
+		{name:"970x250_atlas_1", frames: [[0,0,1280,418],[1282,0,1280,418],[2564,0,1280,418],[0,420,1280,418],[1282,420,1280,418],[2564,420,1280,418],[0,840,1280,418],[1282,840,1280,418],[2564,840,1280,418],[0,1260,1280,418],[1282,1260,1280,418],[2564,1260,1280,418],[0,1680,1280,418],[1282,1680,475,26]]}
 ];
 
 
@@ -90,35 +90,35 @@ lib.ssMetadata = [
 
 
 
-(lib.ABC0APR_0002s_0001_ReplacingyourHVACsystemhasneverbeeneasier = function() {
+(lib.ABC0APR_0002s_0002_Layer1 = function() {
 	this.initialize(ss["970x250_atlas_1"]);
 	this.gotoAndStop(9);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.ABC0APR_0002s_0002_Layer1 = function() {
+(lib.ABC0APR_0002s_0003_ABCGreenBlockswithdarkdescriptorsTradmarked = function() {
 	this.initialize(ss["970x250_atlas_1"]);
 	this.gotoAndStop(10);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.ABC0APR_0002s_0003_ABCGreenBlockswithdarkdescriptorsTradmarked = function() {
+(lib.ABC0APR_0002s_0004_ILLICENSE055013536 = function() {
 	this.initialize(ss["970x250_atlas_1"]);
 	this.gotoAndStop(11);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.ABC0APR_0002s_0004_ILLICENSE055013536 = function() {
+(lib.ABC0APR_0002s_0005_Group1 = function() {
 	this.initialize(ss["970x250_atlas_1"]);
 	this.gotoAndStop(12);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.ABC0APR_0002s_0005_Group1 = function() {
+(lib.Bitmap17 = function() {
 	this.initialize(ss["970x250_atlas_1"]);
 	this.gotoAndStop(13);
 }).prototype = p = new cjs.Sprite();
@@ -291,14 +291,15 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.instance = new lib.ABC0APR_0002s_0001_ReplacingyourHVACsystemhasneverbeeneasier();
+	this.instance = new lib.Bitmap17();
+	this.instance.setTransform(734,86);
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
 
 	this._renderFirstFrame();
 
 }).prototype = p = new cjs.MovieClip();
-p.nominalBounds = new cjs.Rectangle(0,0,1280,418);
+p.nominalBounds = new cjs.Rectangle(734,86,475,26);
 
 
 (lib.Symbol1 = function(mode,startPosition,loop,reversed) {
@@ -485,7 +486,7 @@ if (reversed == null) { reversed = false; }
 
 	// Layer_17
 	this.instance_7 = new lib.ABC0APR_0002s_0005_Group1();
-	this.instance_7.setTransform(121,10,0.5713,0.5713);
+	this.instance_7.setTransform(111,0,0.6,0.6);
 
 	this.timeline.addTween(cjs.Tween.get(this.instance_7).wait(240));
 

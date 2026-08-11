@@ -3,7 +3,7 @@
 var p; // shortcut to reference prototypes
 var lib={};var ss={};var img={};
 lib.ssMetadata = [
-		{name:"728x90_atlas_1", frames: [[0,0,600,500],[602,0,1280,100],[602,102,1280,100],[602,204,1280,100],[602,306,1280,100],[602,408,1280,100],[0,510,1280,100],[0,612,1280,100],[0,714,1280,100],[1282,510,364,34]]}
+		{name:"728x90_atlas_1", frames: [[0,0,600,500],[602,0,1280,100],[602,102,1280,100],[602,204,1280,100],[602,306,1280,100],[602,408,1280,100],[0,510,1280,100],[0,612,1280,100],[1282,510,364,34],[1282,546,475,26]]}
 ];
 
 
@@ -48,49 +48,49 @@ lib.ssMetadata = [
 
 
 
-(lib.ABC0APR_0001s_0002_ReplacingyourHVACsystemhasneverbeeneasier = function() {
+(lib.ABC0APR_0001s_0003_ABCGreenBlockswithdarkdescriptorsTradmarked = function() {
 	this.initialize(ss["728x90_atlas_1"]);
 	this.gotoAndStop(3);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.ABC0APR_0001s_0003_ABCGreenBlockswithdarkdescriptorsTradmarked = function() {
+(lib.ABC0APR_0001s_0004_Layer2 = function() {
 	this.initialize(ss["728x90_atlas_1"]);
 	this.gotoAndStop(4);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.ABC0APR_0001s_0004_Layer2 = function() {
+(lib.ABC0APR_0001s_0005_Group1copy = function() {
 	this.initialize(ss["728x90_atlas_1"]);
 	this.gotoAndStop(5);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.ABC0APR_0001s_0005_Group1copy = function() {
+(lib.ABC0APR_0001s_0006_ILLICENSE055013536 = function() {
 	this.initialize(ss["728x90_atlas_1"]);
 	this.gotoAndStop(6);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.ABC0APR_0001s_0006_ILLICENSE055013536 = function() {
+(lib.AsteriskCopy = function() {
 	this.initialize(ss["728x90_atlas_1"]);
 	this.gotoAndStop(7);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.AsteriskCopy = function() {
+(lib.Bitmap44 = function() {
 	this.initialize(ss["728x90_atlas_1"]);
 	this.gotoAndStop(8);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.Bitmap44 = function() {
+(lib.Bitmap45 = function() {
 	this.initialize(ss["728x90_atlas_1"]);
 	this.gotoAndStop(9);
 }).prototype = p = new cjs.Sprite();
@@ -176,15 +176,15 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.instance = new lib.ABC0APR_0001s_0002_ReplacingyourHVACsystemhasneverbeeneasier();
-	this.instance.setTransform(23,-7,0.8914,0.8917);
+	this.instance = new lib.Bitmap45();
+	this.instance.setTransform(58,0,0.8526,0.8516);
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
 
 	this._renderFirstFrame();
 
 }).prototype = p = new cjs.MovieClip();
-p.nominalBounds = new cjs.Rectangle(23,-7,1141,89.2);
+p.nominalBounds = new cjs.Rectangle(58,0,405,22.2);
 
 
 (lib.Symbol1 = function(mode,startPosition,loop,reversed) {
@@ -261,19 +261,24 @@ if (reversed == null) { reversed = false; }
 
 	// Layer_6
 	this.instance_4 = new lib.Symbol2("synched",0);
-	this.instance_4.setTransform(-41.15,71.75,0.5045,0.5045,0,0,0,640,209.2);
-	this.instance_4.alpha = 0;
+	this.instance_4.setTransform(-53.85,62.35,0.4767,0.475,0,0,0,639.8,209.2);
 	this.instance_4._off = true;
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_4).wait(76).to({_off:false},0).to({regY:209.1,y:60.5,alpha:1},13,cjs.Ease.quartOut).wait(151));
+	this.timeline.addTween(cjs.Tween.get(this.instance_4).wait(76).to({_off:false},0).to({y:54.85},13,cjs.Ease.get(1)).wait(151));
 
 	// limited_offer
 	this.instance_5 = new lib.Symbol7("synched",0);
-	this.instance_5.setTransform(-41.15,54.4,0.5045,0.5045,0,0,0,640,209);
-	this.instance_5.alpha = 0;
+	this.instance_5.setTransform(-26,3.5,0.4668,0.4652,0,0,0,640.6,209.6);
 	this.instance_5._off = true;
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_5).wait(25).to({_off:false},0).to({regX:640.6,regY:209.6,scaleX:0.4668,scaleY:0.4652,x:-26,y:53.5,alpha:1},15,cjs.Ease.backOut).wait(200));
+	this.timeline.addTween(cjs.Tween.get(this.instance_5).wait(25).to({_off:false},0).to({y:53.5},15,cjs.Ease.get(1)).wait(200));
+
+	// Layer_7
+	this.shape = new cjs.Shape();
+	this.shape.graphics.f("#FFFFFF").s().p("AsCKPIAA0dIYFAAIAAUdg");
+	this.shape.setTransform(293.625,-9.75);
+
+	this.timeline.addTween(cjs.Tween.get(this.shape).wait(240));
 
 	// Layer_8
 	this.instance_6 = new lib.Symbol1("synched",0);
@@ -298,7 +303,7 @@ if (reversed == null) { reversed = false; }
 	this._renderFirstFrame();
 
 }).prototype = p = new cjs.MovieClip();
-p.nominalBounds = new cjs.Rectangle(-365.3,-243,730.2,252.3);
+p.nominalBounds = new cjs.Rectangle(-365.3,-243,736.1,298.8);
 
 
 // stage content:
@@ -328,7 +333,7 @@ if (reversed == null) { reversed = false; }
 	this._renderFirstFrame();
 
 }).prototype = p = new lib.AnMovieClip();
-p.nominalBounds = new cjs.Rectangle(30,-134,794,224.5);
+p.nominalBounds = new cjs.Rectangle(30,-134,794,253.7);
 // library properties:
 lib.properties = {
 	id: '218B41B0527B415DB5C2D4D702281420',

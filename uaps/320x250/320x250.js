@@ -3,7 +3,7 @@
 var p; // shortcut to reference prototypes
 var lib={};var ss={};var img={};
 lib.ssMetadata = [
-		{name:"320x250_atlas_1", frames: [[0,420,600,500],[0,922,600,500],[602,420,600,500],[0,1424,600,500],[602,922,600,500],[0,1926,600,500],[602,1424,600,500],[0,2428,600,500],[602,1926,600,500],[0,2930,600,500],[602,2428,600,500],[0,3432,600,500],[602,2930,600,500],[602,3432,600,500],[0,0,1280,418]]}
+		{name:"320x250_atlas_1", frames: [[0,420,600,500],[602,420,600,500],[1204,420,600,500],[0,922,600,500],[602,922,600,500],[1204,922,600,500],[0,1424,600,500],[602,1424,600,500],[1204,1424,600,500],[0,1926,600,500],[602,1926,600,500],[1204,1926,600,500],[0,2428,600,500],[0,0,1280,418],[1282,0,475,26]]}
 ];
 
 
@@ -97,35 +97,35 @@ lib.ssMetadata = [
 
 
 
-(lib.ABC0APR_0000s_0003_ReplacingyourHVACsystemhasneverbeeneasier = function() {
+(lib.ABC0APR_0000s_0004_Layer3 = function() {
 	this.initialize(ss["320x250_atlas_1"]);
 	this.gotoAndStop(10);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.ABC0APR_0000s_0004_Layer3 = function() {
+(lib.ABC0APR_0000s_0005_GradientFill1 = function() {
 	this.initialize(ss["320x250_atlas_1"]);
 	this.gotoAndStop(11);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.ABC0APR_0000s_0005_GradientFill1 = function() {
+(lib.ABC0APR_0000s_0006_Group1 = function() {
 	this.initialize(ss["320x250_atlas_1"]);
 	this.gotoAndStop(12);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.ABC0APR_0000s_0006_Group1 = function() {
+(lib.ABC0APR_0001s_0000__Minimum10000purchaseOfferexpires8_31_26 = function() {
 	this.initialize(ss["320x250_atlas_1"]);
 	this.gotoAndStop(13);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.ABC0APR_0001s_0000__Minimum10000purchaseOfferexpires8_31_26 = function() {
+(lib.Bitmap32 = function() {
 	this.initialize(ss["320x250_atlas_1"]);
 	this.gotoAndStop(14);
 }).prototype = p = new cjs.Sprite();
@@ -305,15 +305,15 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.instance = new lib.ABC0APR_0000s_0003_ReplacingyourHVACsystemhasneverbeeneasier();
-	this.instance.setTransform(0,0,0.5,0.5);
+	this.instance = new lib.Bitmap32();
+	this.instance.setTransform(8,190,0.3515,0.3517);
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
 
 	this._renderFirstFrame();
 
 }).prototype = p = new cjs.MovieClip();
-p.nominalBounds = new cjs.Rectangle(0,0,300,250);
+p.nominalBounds = new cjs.Rectangle(8,190,167,9.199999999999989);
 
 
 (lib.Symbol1 = function(mode,startPosition,loop,reversed) {
@@ -329,14 +329,14 @@ if (reversed == null) { reversed = false; }
 
 	// Layer_1
 	this.instance = new lib.ABC0APR_0000s_0004_Layer3();
-	this.instance.setTransform(0,0,0.5,0.5);
+	this.instance.setTransform(-14,-38,0.5733,0.5733);
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
 
 	this._renderFirstFrame();
 
 }).prototype = p = new cjs.MovieClip();
-p.nominalBounds = new cjs.Rectangle(0,0,300,250);
+p.nominalBounds = new cjs.Rectangle(-14,-38,344,286.7);
 
 
 // stage content:
@@ -487,7 +487,7 @@ if (reversed == null) { reversed = false; }
 	this._renderFirstFrame();
 
 }).prototype = p = new lib.AnMovieClip();
-p.nominalBounds = new cjs.Rectangle(161.5,65,628.5,214);
+p.nominalBounds = new cjs.Rectangle(153.4,65,636.6,214);
 // library properties:
 lib.properties = {
 	id: '218B41B0527B415DB5C2D4D702281420',
@@ -497,7 +497,7 @@ lib.properties = {
 	color: "#FFFFFF",
 	opacity: 1.00,
 	manifest: [
-		{src:"images/320x250_atlas_1.png", id:"320x250_atlas_1"}
+		{src:"images/320x250_atlas_1.png?1786477189399", id:"320x250_atlas_1"}
 	],
 	preloads: []
 };

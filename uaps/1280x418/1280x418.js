@@ -3,7 +3,7 @@
 var p; // shortcut to reference prototypes
 var lib={};var ss={};var img={};
 lib.ssMetadata = [
-		{name:"1280x418_atlas_1", frames: [[0,0,1280,418],[1282,0,1280,418],[2564,0,1280,418],[0,420,1280,418],[1282,420,1280,418],[2564,420,1280,418],[0,840,1280,418],[1282,840,1280,418],[2564,840,1280,418],[0,1260,1280,418],[1282,1260,1280,418],[2564,1260,1280,418],[0,1680,1280,418],[1282,1680,1280,418],[2564,1680,1280,418]]}
+		{name:"1280x418_atlas_1", frames: [[0,0,1280,418],[1282,0,1280,418],[2564,0,1280,418],[0,420,1280,418],[1282,420,1280,418],[2564,420,1280,418],[0,840,1280,418],[1282,840,1280,418],[2564,840,1280,418],[0,1260,1280,418],[1282,1260,1280,418],[2564,1260,1280,418],[0,1680,1280,418],[1282,1680,475,26]]}
 ];
 
 
@@ -41,93 +41,86 @@ lib.ssMetadata = [
 
 
 
-(lib.ABC0APR_0002s_0000_Rectangle2 = function() {
+(lib.ABC0APR_0002s_0000s_0000_GreenZero = function() {
 	this.initialize(ss["1280x418_atlas_1"]);
 	this.gotoAndStop(2);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.ABC0APR_0002s_0000s_0000_GreenZero = function() {
+(lib.ABC0APR_0002s_0000s_0002_APRFinancing = function() {
 	this.initialize(ss["1280x418_atlas_1"]);
 	this.gotoAndStop(3);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.ABC0APR_0002s_0000s_0002_APRFinancing = function() {
+(lib.ABC0APR_0002s_0000s_0003_LIMITEDOFFER = function() {
 	this.initialize(ss["1280x418_atlas_1"]);
 	this.gotoAndStop(4);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.ABC0APR_0002s_0000s_0003_LIMITEDOFFER = function() {
+(lib.ABC0APR_0002s_0000s_0004_DOWN = function() {
 	this.initialize(ss["1280x418_atlas_1"]);
 	this.gotoAndStop(5);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.ABC0APR_0002s_0000s_0004_DOWN = function() {
+(lib.ABC0APR_0002s_0000s_0005_Rectangle1copy2 = function() {
 	this.initialize(ss["1280x418_atlas_1"]);
 	this.gotoAndStop(6);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.ABC0APR_0002s_0000s_0005_Rectangle1copy2 = function() {
+(lib.ABC0APR_0002s_0000s_0006_Rectangle1copy = function() {
 	this.initialize(ss["1280x418_atlas_1"]);
 	this.gotoAndStop(7);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.ABC0APR_0002s_0000s_0006_Rectangle1copy = function() {
+(lib.ABC0APR_0002s_0000s_0007_Rectangle1 = function() {
 	this.initialize(ss["1280x418_atlas_1"]);
 	this.gotoAndStop(8);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.ABC0APR_0002s_0000s_0007_Rectangle1 = function() {
+(lib.ABC0APR_0002s_0002_Layer1 = function() {
 	this.initialize(ss["1280x418_atlas_1"]);
 	this.gotoAndStop(9);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.ABC0APR_0002s_0001_ReplacingyourHVACsystemhasneverbeeneasier = function() {
+(lib.ABC0APR_0002s_0003_ABCGreenBlockswithdarkdescriptorsTradmarked = function() {
 	this.initialize(ss["1280x418_atlas_1"]);
 	this.gotoAndStop(10);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.ABC0APR_0002s_0002_Layer1 = function() {
+(lib.ABC0APR_0002s_0004_ILLICENSE055013536 = function() {
 	this.initialize(ss["1280x418_atlas_1"]);
 	this.gotoAndStop(11);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.ABC0APR_0002s_0003_ABCGreenBlockswithdarkdescriptorsTradmarked = function() {
+(lib.ABC0APR_0002s_0005_Group1 = function() {
 	this.initialize(ss["1280x418_atlas_1"]);
 	this.gotoAndStop(12);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.ABC0APR_0002s_0004_ILLICENSE055013536 = function() {
+(lib.Bitmap17 = function() {
 	this.initialize(ss["1280x418_atlas_1"]);
 	this.gotoAndStop(13);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.ABC0APR_0002s_0005_Group1 = function() {
-	this.initialize(ss["1280x418_atlas_1"]);
-	this.gotoAndStop(14);
 }).prototype = p = new cjs.Sprite();
 
 
@@ -298,14 +291,15 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.instance = new lib.ABC0APR_0002s_0001_ReplacingyourHVACsystemhasneverbeeneasier();
+	this.instance = new lib.Bitmap17();
+	this.instance.setTransform(754,83,0.9326,0.9322);
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
 
 	this._renderFirstFrame();
 
 }).prototype = p = new cjs.MovieClip();
-p.nominalBounds = new cjs.Rectangle(0,0,1280,418);
+p.nominalBounds = new cjs.Rectangle(754,83,443,24.299999999999997);
 
 
 (lib.Symbol1 = function(mode,startPosition,loop,reversed) {
@@ -342,39 +336,34 @@ if (reversed == null) { reversed = false; }
 	props.reversed = reversed;
 	cjs.MovieClip.apply(this,[props]);
 
-	// Layer_13
-	this.instance = new lib.ABC0APR_0002s_0000_Rectangle2();
+	// Layer_12
+	this.instance = new lib.ABC0APR_0002s_0000s_0000_GreenZero();
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(240));
 
-	// Layer_12
-	this.instance_1 = new lib.ABC0APR_0002s_0000s_0000_GreenZero();
-
-	this.timeline.addTween(cjs.Tween.get(this.instance_1).wait(240));
-
 	// Layer_11
-	this.instance_2 = new lib.Symbol9("synched",0);
-	this.instance_2.setTransform(472,305.05,0.5575,0.5575,0,0,0,472,305);
+	this.instance_1 = new lib.Symbol9("synched",0);
+	this.instance_1.setTransform(472,305.05,0.5575,0.5575,0,0,0,472,305);
+	this.instance_1.alpha = 0;
+	this.instance_1._off = true;
+
+	this.timeline.addTween(cjs.Tween.get(this.instance_1).wait(52).to({_off:false},0).to({scaleX:1,scaleY:1,y:305,alpha:1},13,cjs.Ease.backOut).wait(175));
+
+	// Layer_10
+	this.instance_2 = new lib.Symbol8("synched",0);
+	this.instance_2.setTransform(519.05,215,0.5594,0.5594,0,0,0,522,219);
 	this.instance_2.alpha = 0;
 	this.instance_2._off = true;
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_2).wait(52).to({_off:false},0).to({scaleX:1,scaleY:1,y:305,alpha:1},13,cjs.Ease.backOut).wait(175));
+	this.timeline.addTween(cjs.Tween.get(this.instance_2).wait(47).to({_off:false},0).to({scaleX:1,scaleY:1,x:522,y:219,alpha:1},13,cjs.Ease.backOut).wait(180));
 
-	// Layer_10
-	this.instance_3 = new lib.Symbol8("synched",0);
-	this.instance_3.setTransform(519.05,215,0.5594,0.5594,0,0,0,522,219);
+	// Layer_8
+	this.instance_3 = new lib.Symbol6("synched",0);
+	this.instance_3.setTransform(477.95,112.05,0.8009,0.8009,0,0,0,477.9,112);
 	this.instance_3.alpha = 0;
 	this.instance_3._off = true;
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_3).wait(47).to({_off:false},0).to({scaleX:1,scaleY:1,x:522,y:219,alpha:1},13,cjs.Ease.backOut).wait(180));
-
-	// Layer_8
-	this.instance_4 = new lib.Symbol6("synched",0);
-	this.instance_4.setTransform(477.95,112.05,0.8009,0.8009,0,0,0,477.9,112);
-	this.instance_4.alpha = 0;
-	this.instance_4._off = true;
-
-	this.timeline.addTween(cjs.Tween.get(this.instance_4).wait(42).to({_off:false},0).to({regX:478,scaleX:1,scaleY:1,x:478,y:112,alpha:1},14,cjs.Ease.backOut).wait(184));
+	this.timeline.addTween(cjs.Tween.get(this.instance_3).wait(42).to({_off:false},0).to({regX:478,scaleX:1,scaleY:1,x:478,y:112,alpha:1},14,cjs.Ease.backOut).wait(184));
 
 	// Layer_16 (mask)
 	var mask = new cjs.Shape();
@@ -383,17 +372,17 @@ if (reversed == null) { reversed = false; }
 	mask.setTransform(480.5,124.1);
 
 	// Layer_7
-	this.instance_5 = new lib.Symbol5("synched",0);
-	this.instance_5.setTransform(333.05,249,1,1,0,0,0,640,209);
-	this.instance_5._off = true;
+	this.instance_4 = new lib.Symbol5("synched",0);
+	this.instance_4.setTransform(333.05,249,1,1,0,0,0,640,209);
+	this.instance_4._off = true;
 
-	var maskedShapeInstanceList = [this.instance_5];
+	var maskedShapeInstanceList = [this.instance_4];
 
 	for(var shapedInstanceItr = 0; shapedInstanceItr < maskedShapeInstanceList.length; shapedInstanceItr++) {
 		maskedShapeInstanceList[shapedInstanceItr].mask = mask;
 	}
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_5).wait(14).to({_off:false},0).to({x:640,y:209},16,cjs.Ease.cubicOut).wait(210));
+	this.timeline.addTween(cjs.Tween.get(this.instance_4).wait(14).to({_off:false},0).to({x:640,y:209},16,cjs.Ease.cubicOut).wait(210));
 
 	// Layer_15 (mask)
 	var mask_1 = new cjs.Shape();
@@ -402,17 +391,17 @@ if (reversed == null) { reversed = false; }
 	mask_1.setTransform(511.5,219.05);
 
 	// Layer_6
-	this.instance_6 = new lib.Symbol4("synched",0);
-	this.instance_6.setTransform(282.05,197,1,1,0,0,0,640,209);
-	this.instance_6._off = true;
+	this.instance_5 = new lib.Symbol4("synched",0);
+	this.instance_5.setTransform(282.05,197,1,1,0,0,0,640,209);
+	this.instance_5._off = true;
 
-	var maskedShapeInstanceList = [this.instance_6];
+	var maskedShapeInstanceList = [this.instance_5];
 
 	for(var shapedInstanceItr = 0; shapedInstanceItr < maskedShapeInstanceList.length; shapedInstanceItr++) {
 		maskedShapeInstanceList[shapedInstanceItr].mask = mask_1;
 	}
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_6).wait(7).to({_off:false},0).to({x:640,y:209},16,cjs.Ease.cubicOut).wait(217));
+	this.timeline.addTween(cjs.Tween.get(this.instance_5).wait(7).to({_off:false},0).to({x:640,y:209},16,cjs.Ease.cubicOut).wait(217));
 
 	// Layer_14 (mask)
 	var mask_2 = new cjs.Shape();
@@ -421,57 +410,57 @@ if (reversed == null) { reversed = false; }
 	mask_2.setTransform(461.925,299.55);
 
 	// Layer_5
-	this.instance_7 = new lib.Symbol3("synched",0);
-	this.instance_7.setTransform(320.05,149.05,1,1,0,0,0,640,209);
+	this.instance_6 = new lib.Symbol3("synched",0);
+	this.instance_6.setTransform(320.05,149.05,1,1,0,0,0,640,209);
 
-	var maskedShapeInstanceList = [this.instance_7];
+	var maskedShapeInstanceList = [this.instance_6];
 
 	for(var shapedInstanceItr = 0; shapedInstanceItr < maskedShapeInstanceList.length; shapedInstanceItr++) {
 		maskedShapeInstanceList[shapedInstanceItr].mask = mask_2;
 	}
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_7).to({x:640,y:209},18,cjs.Ease.cubicOut).wait(222));
+	this.timeline.addTween(cjs.Tween.get(this.instance_6).to({x:640,y:209},18,cjs.Ease.cubicOut).wait(222));
 
 	// Layer_4
-	this.instance_8 = new lib.Symbol2("synched",0);
-	this.instance_8.setTransform(640,231.3,1,1,0,0,0,640,209);
-	this.instance_8.alpha = 0;
-	this.instance_8._off = true;
+	this.instance_7 = new lib.Symbol2("synched",0);
+	this.instance_7.setTransform(640,231.3,1,1,0,0,0,640,209);
+	this.instance_7.alpha = 0;
+	this.instance_7._off = true;
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_8).wait(76).to({_off:false},0).to({y:209,alpha:1},13,cjs.Ease.quartOut).wait(151));
+	this.timeline.addTween(cjs.Tween.get(this.instance_7).wait(76).to({_off:false},0).to({y:209,alpha:1},13,cjs.Ease.quartOut).wait(151));
 
 	// Layer_9
-	this.instance_9 = new lib.Symbol7("synched",0);
-	this.instance_9.setTransform(656,247.95,1,1,0,0,0,640,209);
-	this.instance_9._off = true;
+	this.instance_8 = new lib.Symbol7("synched",0);
+	this.instance_8.setTransform(656,247.95,1,1,0,0,0,640,209);
+	this.instance_8._off = true;
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_9).wait(25).to({_off:false},0).to({x:640,y:209},15,cjs.Ease.backOut).wait(200));
+	this.timeline.addTween(cjs.Tween.get(this.instance_8).wait(25).to({_off:false},0).to({x:640,y:209},15,cjs.Ease.backOut).wait(200));
 
 	// Layer_3
-	this.instance_10 = new lib.Symbol1("synched",0);
-	this.instance_10.setTransform(687.95,209,1,1,0,0,0,640,209);
-	this.instance_10.alpha = 0;
-	this.instance_10._off = true;
+	this.instance_9 = new lib.Symbol1("synched",0);
+	this.instance_9.setTransform(687.95,209,1,1,0,0,0,640,209);
+	this.instance_9.alpha = 0;
+	this.instance_9._off = true;
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_10).wait(102).to({_off:false},0).to({x:640,alpha:1},18,cjs.Ease.backOut).wait(120));
+	this.timeline.addTween(cjs.Tween.get(this.instance_9).wait(102).to({_off:false},0).to({x:640,alpha:1},18,cjs.Ease.backOut).wait(120));
 
 	// Layer_2
-	this.instance_11 = new lib.ABC0APR_0002s_0003_ABCGreenBlockswithdarkdescriptorsTradmarked();
+	this.instance_10 = new lib.ABC0APR_0002s_0003_ABCGreenBlockswithdarkdescriptorsTradmarked();
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_11).wait(240));
+	this.timeline.addTween(cjs.Tween.get(this.instance_10).wait(240));
 
 	// Layer_1
-	this.instance_12 = new lib.ABC0APR_0001s_0000__Minimum10000purchaseOfferexpires8_31_26();
+	this.instance_11 = new lib.ABC0APR_0001s_0000__Minimum10000purchaseOfferexpires8_31_26();
 
-	this.instance_13 = new lib.ABC0APR_0002s_0004_ILLICENSE055013536();
-	this.instance_13.setTransform(1135,0);
+	this.instance_12 = new lib.ABC0APR_0002s_0004_ILLICENSE055013536();
+	this.instance_12.setTransform(1135,0);
 
-	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_13},{t:this.instance_12}]}).wait(240));
+	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_12},{t:this.instance_11}]}).wait(240));
 
 	// Layer_17
-	this.instance_14 = new lib.ABC0APR_0002s_0005_Group1();
+	this.instance_13 = new lib.ABC0APR_0002s_0005_Group1();
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_14).wait(240));
+	this.timeline.addTween(cjs.Tween.get(this.instance_13).wait(240));
 
 	this._renderFirstFrame();
 
