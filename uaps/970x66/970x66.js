@@ -3,7 +3,7 @@
 var p; // shortcut to reference prototypes
 var lib={};var ss={};var img={};
 lib.ssMetadata = [
-		{name:"970x66_atlas_1", frames: [[0,0,1280,100],[0,102,1280,100],[0,204,1280,100],[0,306,1280,100],[0,408,1280,100],[0,510,1280,100],[0,612,1280,100],[0,714,1280,100],[0,816,1280,100]]}
+		{name:"970x66_atlas_1", frames: [[0,0,600,500],[602,0,1280,100],[602,102,1280,100],[602,204,1280,100],[602,306,1280,100],[602,408,1280,100],[0,510,1280,100],[0,612,1280,100],[0,714,1280,100],[1282,510,364,34]]}
 ];
 
 
@@ -27,67 +27,119 @@ lib.ssMetadata = [
 
 
 
-(lib._1280x100 = function() {
+(lib.ABC0APR_0000s_0001__Minimum10000purchaseOfferexpires8_31_26 = function() {
 	this.initialize(ss["970x66_atlas_1"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.RogersandHolland_0000s_0000_9cdb952fa9a54dd189692d165925a3be = function() {
+(lib.ABC0APR_0001s_0000s_0003_GreenZero = function() {
 	this.initialize(ss["970x66_atlas_1"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.RogersandHolland_0000s_0000s_0000_ShopNow = function() {
+(lib.ABC0APR_0001s_0000s_0004_Rectangle4 = function() {
 	this.initialize(ss["970x66_atlas_1"]);
 	this.gotoAndStop(2);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.RogersandHolland_0000s_0000s_0001_Rectangle1 = function() {
+(lib.ABC0APR_0001s_0002_ReplacingyourHVACsystemhasneverbeeneasier = function() {
 	this.initialize(ss["970x66_atlas_1"]);
 	this.gotoAndStop(3);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.RogersandHolland_0000s_0005_fallpromoHPHerodesktop = function() {
+(lib.ABC0APR_0001s_0003_ABCGreenBlockswithdarkdescriptorsTradmarked = function() {
 	this.initialize(ss["970x66_atlas_1"]);
 	this.gotoAndStop(4);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.RogersandHolland_0001s_0001_ExactlyWhatYouNeed = function() {
+(lib.ABC0APR_0001s_0004_Layer2 = function() {
 	this.initialize(ss["970x66_atlas_1"]);
 	this.gotoAndStop(5);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.RogersandHolland_0001s_0002_ThisHolidaySeasonLetUsHelpYouFind = function() {
+(lib.ABC0APR_0001s_0005_Group1copy = function() {
 	this.initialize(ss["970x66_atlas_1"]);
 	this.gotoAndStop(6);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.RogersandHolland_0001s_0004_Layer8 = function() {
+(lib.ABC0APR_0001s_0006_ILLICENSE055013536 = function() {
 	this.initialize(ss["970x66_atlas_1"]);
 	this.gotoAndStop(7);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.RogersandHolland_0001s_0005_EndorsedbyCourtneyCroninESPNReporter = function() {
+(lib.AsteriskCopy = function() {
 	this.initialize(ss["970x66_atlas_1"]);
 	this.gotoAndStop(8);
 }).prototype = p = new cjs.Sprite();
 
+
+
+(lib.Bitmap44 = function() {
+	this.initialize(ss["970x66_atlas_1"]);
+	this.gotoAndStop(9);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.Symbol7 = function(mode,startPosition,loop,reversed) {
+if (loop == null) { loop = true; }
+if (reversed == null) { reversed = false; }
+	var props = new Object();
+	props.mode = mode;
+	props.startPosition = startPosition;
+	props.labels = {};
+	props.loop = loop;
+	props.reversed = reversed;
+	cjs.MovieClip.apply(this,[props]);
+
+	// Layer_1
+	this.instance = new lib.Bitmap44();
+	this.instance.setTransform(1173,38,0.7472,0.7467);
+
+	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
+
+	this._renderFirstFrame();
+
+}).prototype = p = new cjs.MovieClip();
+p.nominalBounds = new cjs.Rectangle(1173,38,272,25.4);
+
+
+(lib.Symbol6 = function(mode,startPosition,loop,reversed) {
+if (loop == null) { loop = true; }
+if (reversed == null) { reversed = false; }
+	var props = new Object();
+	props.mode = mode;
+	props.startPosition = startPosition;
+	props.labels = {};
+	props.loop = loop;
+	props.reversed = reversed;
+	cjs.MovieClip.apply(this,[props]);
+
+	// Layer_1
+	this.instance = new lib.AsteriskCopy();
+
+	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
+
+	this._renderFirstFrame();
+
+}).prototype = p = new cjs.MovieClip();
+p.nominalBounds = new cjs.Rectangle(0,0,1280,100);
 
 
 (lib.Symbol3 = function(mode,startPosition,loop,reversed) {
@@ -102,15 +154,14 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.instance = new lib.RogersandHolland_0001s_0001_ExactlyWhatYouNeed();
-	this.instance.setTransform(89,0,0.66,0.66);
+	this.instance = new lib.ABC0APR_0001s_0000s_0004_Rectangle4();
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
 
 	this._renderFirstFrame();
 
 }).prototype = p = new cjs.MovieClip();
-p.nominalBounds = new cjs.Rectangle(89,0,844.8,66);
+p.nominalBounds = new cjs.Rectangle(0,0,1280,100);
 
 
 (lib.Symbol2 = function(mode,startPosition,loop,reversed) {
@@ -125,15 +176,15 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.instance = new lib.RogersandHolland_0001s_0002_ThisHolidaySeasonLetUsHelpYouFind();
-	this.instance.setTransform(86,0,0.66,0.66);
+	this.instance = new lib.ABC0APR_0001s_0002_ReplacingyourHVACsystemhasneverbeeneasier();
+	this.instance.setTransform(0,-7);
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
 
 	this._renderFirstFrame();
 
 }).prototype = p = new cjs.MovieClip();
-p.nominalBounds = new cjs.Rectangle(86,0,844.8,66);
+p.nominalBounds = new cjs.Rectangle(0,-7,1280,100);
 
 
 (lib.Symbol1 = function(mode,startPosition,loop,reversed) {
@@ -148,18 +199,15 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.instance = new lib.RogersandHolland_0000s_0000s_0000_ShopNow();
-	this.instance.setTransform(0,0,0.66,0.66);
+	this.instance = new lib.ABC0APR_0001s_0004_Layer2();
+	this.instance.setTransform(0,-10);
 
-	this.instance_1 = new lib.RogersandHolland_0000s_0000s_0001_Rectangle1();
-	this.instance_1.setTransform(0,0,0.66,0.66);
-
-	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_1},{t:this.instance}]}).wait(1));
+	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
 
 	this._renderFirstFrame();
 
 }).prototype = p = new cjs.MovieClip();
-p.nominalBounds = new cjs.Rectangle(0,0,844.8,66);
+p.nominalBounds = new cjs.Rectangle(0,-10,1280,100);
 
 
 // stage content:
@@ -174,57 +222,93 @@ if (reversed == null) { reversed = false; }
 	props.reversed = reversed;
 	cjs.MovieClip.apply(this,[props]);
 
-	// Layer_4
-	this.instance = new lib.Symbol3("synched",0);
-	this.instance.setTransform(637.05,50.35,0.54,0.54,0,0,0,640.1,50);
-	this.instance.alpha = 0;
-	this.instance._off = true;
+	// Layer_6
+	this.instance = new lib.ABC0APR_0000s_0001__Minimum10000purchaseOfferexpires8_31_26();
+	this.instance.setTransform(54,-259,0.66,0.66);
 
-	this.timeline.addTween(cjs.Tween.get(this.instance).wait(21).to({_off:false},0).to({regX:640,scaleX:1,scaleY:1,x:640,y:50,alpha:1},21,cjs.Ease.cubicOut).wait(198));
+	this.timeline.addTween(cjs.Tween.get(this.instance).wait(240));
 
-	// Layer_3
-	this.instance_1 = new lib.Symbol2("synched",0);
-	this.instance_1.setTransform(640,70,1,1,0,0,0,640,50);
-	this.instance_1.alpha = 0;
+	// Layer_12
+	this.instance_1 = new lib.ABC0APR_0001s_0000s_0003_GreenZero();
+	this.instance_1.setTransform(0,0,0.66,0.66);
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_1).to({y:50,alpha:1},22,cjs.Ease.cubicOut).wait(218));
+	this.timeline.addTween(cjs.Tween.get(this.instance_1).wait(240));
 
-	// Layer_2
-	this.instance_2 = new lib.Symbol1("synched",0);
-	this.instance_2.setTransform(160.05,52.95,0.1423,0.1423,0,0,0,197.1,69.9);
+	// Layer_8
+	this.instance_2 = new lib.Symbol6("synched",0);
+	this.instance_2.setTransform(295.4,65.35,0.5286,0.5286,0,0,0,478.1,112);
 	this.instance_2.alpha = 0;
 	this.instance_2._off = true;
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_2).wait(63).to({_off:false},0).to({regY:70,scaleX:1,scaleY:1,x:217.1,y:70,alpha:1},18,cjs.Ease.backOut).wait(159));
+	this.timeline.addTween(cjs.Tween.get(this.instance_2).wait(11).to({_off:false},0).to({regX:477.9,scaleX:0.66,scaleY:0.66,x:315.4,y:73.9,alpha:1},14,cjs.Ease.cubicOut).wait(215));
 
-	// Layer_1
-	this.instance_3 = new lib.RogersandHolland_0001s_0005_EndorsedbyCourtneyCroninESPNReporter();
-	this.instance_3.setTransform(80,-18,0.7117,0.708);
-
-	this.instance_4 = new lib.RogersandHolland_0001s_0004_Layer8();
-	this.instance_4.setTransform(121,1,0.6635,0.6599);
-
-	this.instance_5 = new lib.RogersandHolland_0000s_0000_9cdb952fa9a54dd189692d165925a3be();
-	this.instance_5.setTransform(20,0,0.6635,0.66);
-
-	this.instance_6 = new lib.RogersandHolland_0000s_0005_fallpromoHPHerodesktop();
-	this.instance_6.setTransform(0,-6,0.7578,0.754);
-
-	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_6},{t:this.instance_5},{t:this.instance_4},{t:this.instance_3}]}).wait(240));
+	// Layer_14 (mask)
+	var mask = new cjs.Shape();
+	mask._off = true;
+	mask.graphics.p("EA1DAIaI00AAIjNAAIAAwzIV0AAIOeAAIAANgIABDTg");
+	mask.setTransform(418.0697,41.3813);
 
 	// Layer_5
-	this.instance_7 = new lib._1280x100();
-	this.instance_7.setTransform(0,0,0.7578,0.758);
+	this.instance_3 = new lib.Symbol3("synched",0);
+	this.instance_3.setTransform(256.8,137.95,0.66,0.66,0,0,0,640,209);
+
+	var maskedShapeInstanceList = [this.instance_3];
+
+	for(var shapedInstanceItr = 0; shapedInstanceItr < maskedShapeInstanceList.length; shapedInstanceItr++) {
+		maskedShapeInstanceList[shapedInstanceItr].mask = mask;
+	}
+
+	this.timeline.addTween(cjs.Tween.get(this.instance_3).to({x:422.4},18,cjs.Ease.cubicOut).wait(222));
+
+	// Layer_4
+	this.instance_4 = new lib.Symbol2("synched",0);
+	this.instance_4.setTransform(422.4,152.65,0.66,0.66,0,0,0,640,209);
+	this.instance_4.alpha = 0;
+	this.instance_4._off = true;
+
+	this.timeline.addTween(cjs.Tween.get(this.instance_4).wait(76).to({_off:false},0).to({y:137.95,alpha:1},13,cjs.Ease.quartOut).wait(151));
+
+	// limited_offer
+	this.instance_5 = new lib.Symbol7("synched",0);
+	this.instance_5.setTransform(422.4,130,0.66,0.66,0,0,0,640,209);
+	this.instance_5.alpha = 0;
+	this.instance_5._off = true;
+
+	this.timeline.addTween(cjs.Tween.get(this.instance_5).wait(25).to({_off:false},0).to({y:137.95,alpha:1},15,cjs.Ease.backOut).wait(200));
+
+	// Layer_3
+	this.instance_6 = new lib.Symbol1("synched",0);
+	this.instance_6.setTransform(439.85,137.95,0.66,0.66,0,0,0,640,209);
+	this.instance_6.alpha = 0;
+	this.instance_6._off = true;
+
+	this.timeline.addTween(cjs.Tween.get(this.instance_6).wait(82).to({_off:false},0).to({x:422.4,alpha:1},18,cjs.Ease.backOut).wait(140));
+
+	// Layer_2
+	this.instance_7 = new lib.ABC0APR_0001s_0003_ABCGreenBlockswithdarkdescriptorsTradmarked();
+	this.instance_7.setTransform(0,0,0.66,0.66);
 
 	this.timeline.addTween(cjs.Tween.get(this.instance_7).wait(240));
+
+	// Layer_1
+	this.instance_8 = new lib.ABC0APR_0001s_0006_ILLICENSE055013536();
+	this.instance_8.setTransform(60,0,0.66,0.66);
+
+	this.timeline.addTween(cjs.Tween.get(this.instance_8).wait(240));
+
+	// Layer_17
+	this.instance_9 = new lib.ABC0APR_0001s_0005_Group1copy();
+	this.instance_9.setTransform(0,0,0.66,0.66);
+
+	this.timeline.addTween(cjs.Tween.get(this.instance_9).wait(240));
 
 	this._renderFirstFrame();
 
 }).prototype = p = new lib.AnMovieClip();
-p.nominalBounds = new cjs.Rectangle(485,15,506,71);
+p.nominalBounds = new cjs.Rectangle(483.4,-226,470.20000000000005,302.1);
 // library properties:
 lib.properties = {
-	id: '06F1D1F36AC54C22982C70DBB030A240',
+	id: '218B41B0527B415DB5C2D4D702281420',
 	width: 970,
 	height: 66,
 	fps: 30,
@@ -269,7 +353,7 @@ an.bootstrapCallback=function(fnCallback) {
 };
 
 an.compositions = an.compositions || {};
-an.compositions['06F1D1F36AC54C22982C70DBB030A240'] = {
+an.compositions['218B41B0527B415DB5C2D4D702281420'] = {
 	getStage: function() { return exportRoot.stage; },
 	getLibrary: function() { return lib; },
 	getSpriteSheet: function() { return ss; },
